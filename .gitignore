@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------------------
+# Secrets & API keys — never commit these. Use *.example files as templates.
+# ---------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Single env template at repo root (see .env.example)
+!.env.example
+
+# Common secret filenames
+**/secrets/
+**/*credentials*
+**/*secret*
+*.pem
+*.key
+id_rsa
+id_rsa.*
+*.p12
+*.pfx
+serviceAccount*.json
+google-credentials*.json
+
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
